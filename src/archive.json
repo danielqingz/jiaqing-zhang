@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Real-time prediction of intensive care unit patient acuity and therapy requirements using state-space modelling",
+    "year": "2025",
+    "authors": "Miguel Contreras, Brandon Silva, Benjamin Shickel, Andrea Davidson, Tezcan Ozrazgat-Baslanti, Yuanfang Ren, Ziyuan Guan, Jeremy Balch, Jiaqing Zhang, Sabyasachi Bandyopadhyay, Tyler Loftus, Kia Khezeli, Gloria Lipori, Jessica Sena, Subhash Nerella, Azra Bihorac, Parisa Rashidi",
+    "venue": "Nature Communications",
+    "url": "https://www.nature.com/articles/s41467-025-62121-1"
+  },
+  {
+    "title": "Developing a fair and interpretable representation of the clock drawing test for mitigating low education and racial bias",
+    "year": "2024",
+    "authors": "Jiaqing Zhang, Sabyasachi Bandyopadhyay, Faith Kimmet, Jack Wittmayer, Kia Khezeli, David J Libon, Catherine C Price, Parisa Rashidi",
+    "venue": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-024-68481-w"
+  },
+  {
+    "title": "Transformers and large language models in healthcare: A review",
+    "year": "2024",
+    "authors": "Subhash Nerella, Sabyasachi Bandyopadhyay, Jiaqing Zhang, Miguel Contreras, Scott Siegel, Aysegul Bumin, Brandon Silva, Jessica Sena, Benjamin Shickel, Azra Bihorac, Kia Khezeli, Parisa Rashidi",
+    "venue": "Artificial Intelligence in Medicine",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0933365724001428"
+  },
+  {
+    "title": "Wearable sensors in patient acuity assessment in critical care",
+    "year": "2024",
+    "authors": "Jessica Sena, Mohammad Tahsin Mostafiz, Jiaqing Zhang, Andrea E Davidson, Sabyasachi Bandyopadhyay, Subhash Nerella, Yuanfang Ren, Tezcan Ozrazgat-Baslanti, Benjamin Shickel, Tyler Loftus, William Robson Schwartz, Azra Bihorac, Parisa Rashidi",
+    "venue": "Frontiers in Neurology",
+    "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1386728/full"
+  },
+  {
+    "title": "Leveraging Computer Vision in the Intensive Care Unit (ICU) for Examining Visitation and Mobility",
+    "year": "2024",
+    "authors": "Scott Siegel, Jiaqing Zhang, Sabyasachi Bandyopadhyay, Subhash Nerella, Brandon Silva, Tezcan Baslanti, Azra Bihorac, Parisa Rashidi",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2403.06322"
+  },
+  {
+    "title": "AI-Enhanced Intensive Care Unit: Revolutionizing Patient Care with Pervasive Sensing",
+    "year": "2023",
+    "authors": "Subhash Nerella, Ziyuan Guan, Scott Siegel, Jiaqing Zhang, Kia Khezeli, Azra Bihorac, Parisa Rashidi",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2303.06252"
+  },
+  {
+    "title": "Predicting risk of delirium from ambient noise and light information in the ICU",
+    "year": "2023",
+    "authors": "Sabyasachi Bandyopadhyay, Ahna Cecil, Jessica Sena, Andrea Davidson, Ziyuan Guan, Subhash Nerella, Jiaqing Zhang, Kia Khezeli, Brooke Armfield, Azra Bihorac, Parisa Rashidi",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2303.06253"
+  }
+]

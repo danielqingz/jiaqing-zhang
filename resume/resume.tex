@@ -1,0 +1,66 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.67in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[default]{sourcesanspro}
+\usepackage{xcolor,enumitem,microtype}
+\definecolor{ink}{HTML}{122139}
+\definecolor{accent}{HTML}{007162}
+\usepackage[colorlinks,urlcolor=accent,pdftitle={Jiaqing Zhang - AI Researcher and Engineer},pdfauthor={Jiaqing Zhang}]{hyperref}
+\pagestyle{empty}\setlength{\parindent}{0pt}\color{ink}\raggedright
+\input{glyphtounicode}\pdfgentounicode=1
+\newcommand{\parthead}[1]{\par\vspace{12pt}{\large\bfseries\color{accent}#1}\par\vspace{2pt}\hrule\vspace{5pt}}
+\newcommand{\entry}[3]{\textbf{#1}\enspace{\small #2}\hfill{\small #3}\par}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\begin{document}
+{\fontsize{26}{29}\selectfont\bfseries Jiaqing Zhang}\hfill {\large AI Researcher \& Engineer}\par
+\vspace{5pt}
+\href{mailto:danielqing99@gmail.com}{danielqing99@gmail.com}\quad
+\href{https://jiaqing-zhang.com/}{jiaqing-zhang.com}\quad
+\href{https://github.com/danielqingz}{GitHub}\quad
+\href{https://www.linkedin.com/in/jiaqing-zhang-danielqing/}{LinkedIn}\quad\href{https://scholar.google.com/citations?user=Tbiwu-4AAAAJ}{Google Scholar}\hfill Gainesville, FL\par
+\parthead{Education}
+\entry{University of Florida}{PhD candidate, research in multimodal AI for critical care}{Expected May 2027}
+\entry{University of Florida}{Master of Engineering, Electrical and Computer Engineering}{May 2022}
+\entry{Beijing Jiaotong University}{Bachelor of Engineering, Communication Engineering}{July 2020}
+\parthead{Experience}
+\entry{University of Florida, IC3}{Graduate Research Assistant}{Aug 2022 -- Present}
+\begin{itemize}
+\item Built a data pipeline spanning clinical records, notes, video, imaging, wearable and room sensors for over 400 ICU patients. Trained multimodal models with distributed PyTorch.
+\item Developed MELON to estimate mobility over 12 hours from wrist sensors. Evaluated the model on 126 patients across nine ICUs and presented it as a MICCAI 2025 Spotlight.
+\item Built a multi-agent pipeline for 28,000 clinical reasoning examples and fine-tuned 8B--70B language models using LoRA and DeepSpeed on a multi-node SLURM cluster.
+\end{itemize}
+\vspace{4pt}
+\entry{University of Florida, Biomedical Engineering}{OPS Research Assistant}{Mar -- Aug 2022}
+\begin{itemize}
+\item Developed a real-time YOLO pipeline to detect surgical instruments in intraoperative X-rays.
+\end{itemize}
+\vspace{4pt}
+\vspace{4pt}
+\entry{University of Florida, College of Engineering}{Research Assistant}{Sep 2021 -- Jan 2022}
+\begin{itemize}
+\item Applied image transformers and terrain-aware models to map flooding from satellite imagery.
+\end{itemize}
+\entry{Tencent AI Lab}{NLP Engineering Intern}{Sep 2020 -- Aug 2021}
+\begin{itemize}
+\item Trained Transformer models for TranSmart with entity-aware decoding. Built an evaluation platform that multiple teams used to test translation quality.
+\item Ran distributed GPU training on Tencent Cloud for the WMT 2021 translation competition.
+\end{itemize}
+\vspace{4pt}
+\entry{IBM}{Information Systems Engineering Intern}{Jul -- Aug 2019}
+\begin{itemize}
+\item Built and tested service desk automation workflows using UiPath.
+\end{itemize}
+\parthead{Selected projects}
+\entry{\href{https://github.com/danielqingz/OpenCompany}{OpenCompany}}{Creator, open-source multi-agent workspace}{2026}
+Built a local workspace where agents assign tasks, review deliverables and request human approval within a user-defined budget.\par\vspace{5pt}
+\entry{UUCircle}{Founder \& Product Lead}{2021 -- 2024}
+Led a team building a student community platform with React, Django and MySQL for over 5,000 users.
+\parthead{Selected first-author research}
+\href{https://papers.miccai.org/miccai-2025/0554-Paper5426.html}{\textbf{MELON}} \quad Spectral and temporal fusion for ICU mobility estimation \hfill MICCAI 2025, Spotlight\par
+\href{https://arxiv.org/abs/2412.17832}{\textbf{MANGO}} \quad Multimodal acuity prediction for intensive care \hfill arXiv, 2024\par
+\href{https://www.nature.com/articles/s41598-024-68481-w}{\textbf{FaIRClocks}} \quad Fair and interpretable representations of clock drawings \hfill Scientific Reports, 2024
+\parthead{Technical skills}
+\textbf{Languages}\quad Python, C/C++, CUDA, SQL, TypeScript, JavaScript, Bash\par
+\textbf{Machine learning}\quad PyTorch, Transformers, LoRA, DeepSpeed, FSDP, vLLM, TensorRT, ONNX\par
+\textbf{Systems}\quad Docker, Kubernetes, SLURM, Git, AWS, FastAPI, Django, React, NVIDIA Jetson
+\end{document}
