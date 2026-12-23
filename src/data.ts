@@ -10,6 +10,7 @@ export const links = {
   melon: 'https://papers.miccai.org/miccai-2025/0554-Paper5426.html',
   mango: 'https://arxiv.org/abs/2412.17832',
   pokemon: 'https://github.com/danielqingz/pokemongpt-mcp',
+  medme: 'https://medmenow.com/',
   pokemonMcp: 'https://pokemongpt-455505.uc.r.appspot.com/mcp',
 }
 export const papers = [
@@ -93,6 +94,19 @@ export const jobs = [
 export function work(zh: boolean) {
   return [
     {
+      id: 'medme',
+      name: zh ? 'MedMe 医我' : 'MedMe',
+      kind: 2,
+      meta: zh ? '联合创始人 · 开源' : 'Co-founder · Open source',
+      url: links.medme,
+      summary: zh
+        ? '本地优先的个人病历保险箱，把分散在各家医院的记录整理成一条时间线。'
+        : 'A local-first vault that turns medical records scattered across hospitals into one timeline.',
+      text: zh
+        ? '在几家医院看过病的人，化验单、影像和出院小结往往散落各处。MedMe 可以拍照或导入 PDF，识别日期、医院和检查项目，把记录排到时间线上，并画出各项指标的变化趋势。数据默认只存在本机，原件不会被改动，给医生看时通过二维码端到端加密分享。我是联合创始人，负责人工智能技术研发与科研创新。MedMe 是病历整理工具，不提供医疗诊断或建议。'
+        : 'People who see doctors at several hospitals end up with lab reports, scans and discharge notes in different places. MedMe reads photos and PDFs, identifies dates, hospitals and tests, then arranges them on a timeline with a trend for each indicator. Records stay on the device by default, originals are never modified, and sharing with a doctor is end-to-end encrypted through a QR code. I co-founded MedMe and lead its AI research and development. It organises records and does not give medical advice.',
+    },
+    {
       id: 'mango',
       name: 'MANGO',
       kind: 1,
@@ -119,6 +133,19 @@ export function work(zh: boolean) {
         : 'I built OpenCompany to stop copying answers between AI tools. You choose the models, set a goal and budget, then review the proposed roles. The team hands work between agents and brings decisions back to you for approval or revision.',
     },
     {
+      id: 'pokemon',
+      name: 'PokémonGPT',
+      kind: 2,
+      meta: 'MCP · Python',
+      url: links.pokemon,
+      summary: zh
+        ? '通过 MCP 为 AI 助手提供宝可梦卡牌资料和市场价格。'
+        : 'Pokémon card details and market prices for AI assistants, served over MCP.',
+      text: zh
+        ? 'PokémonGPT 最初是 GPT Store 里的自定义 GPT，评分 4.3，累计 5,000 多次对话。新版是一个开放的 MCP 服务器，Claude、ChatGPT、Cursor 等客户端都能接入，查询约 21,000 张英文卡牌和 80,000 条 TCGplayer 报价，不用再让模型猜价格。'
+        : 'PokémonGPT began as a custom GPT, rated 4.3 across more than 5,000 conversations in the GPT Store. The new version is an open MCP server. Claude, ChatGPT, Cursor and other clients can connect to it and look up about 21,000 English cards and 80,000 TCGplayer listings, so prices are retrieved and not guessed.',
+    },
+    {
       id: 'melon',
       name: 'MELON',
       kind: 1,
@@ -143,19 +170,6 @@ export function work(zh: boolean) {
       text: zh
         ? '我们研究如何从手绘时钟中提取可解释的特征，并比较不同人群的认知评估结果。'
         : 'Our study used a variational autoencoder to represent hand-drawn clocks. We examined how interpretable drawing features related to cognitive scores and compared results across demographic groups.',
-    },
-    {
-      id: 'pokemon',
-      name: 'PokémonGPT',
-      kind: 2,
-      meta: 'MCP · Python',
-      url: links.pokemon,
-      summary: zh
-        ? '通过 MCP 为 AI 助手提供宝可梦卡牌资料和市场价格。'
-        : 'Pokémon card details and market prices for AI assistants, served over MCP.',
-      text: zh
-        ? 'PokémonGPT 最初是 GPT Store 里的自定义 GPT，评分 4.3，累计 5,000 多次对话。新版是一个开放的 MCP 服务器，Claude、ChatGPT、Cursor 等客户端都能接入，查询约 21,000 张英文卡牌和 80,000 条 TCGplayer 报价，不用再让模型猜价格。'
-        : 'PokémonGPT began as a custom GPT, rated 4.3 across more than 5,000 conversations in the GPT Store. The new version is an open MCP server. Claude, ChatGPT, Cursor and other clients can connect to it and look up about 21,000 English cards and 80,000 TCGplayer listings, so prices are retrieved and not guessed.',
     },
     {
       id: 'circle',

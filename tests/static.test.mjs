@@ -6,7 +6,8 @@ test('index is pre-rendered and contains the main entry points', () => {
   for (const text of [
     'Jiaqing Zhang',
     'MANGO',
-    'MELON',
+    'MedMe',
+    'PokémonGPT',
     'OpenCompany',
     'Tencent',
     'Tbiwu-4AAAAJ',

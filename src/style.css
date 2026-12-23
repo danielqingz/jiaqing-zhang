@@ -824,6 +824,9 @@ dialog::backdrop {
 .inside .art.circle {
   aspect-ratio: 1.6;
 }
+.inside .art.medme {
+  aspect-ratio: 2.22;
+}
 .detail {
   padding: 26px 30px 30px;
 }

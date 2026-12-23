@@ -122,9 +122,13 @@ function Detail({
                 ? zh
                   ? '阅读论文'
                   : 'Read paper'
-                : zh
-                  ? '在 GitHub 查看'
-                  : 'View on GitHub'}
+                : !p.url.includes('github.com')
+                  ? zh
+                    ? '访问项目网站'
+                    : 'Visit website'
+                  : zh
+                    ? '在 GitHub 查看'
+                    : 'View on GitHub'}
               <ArrowUpRight size={17} />
             </a>
           )}

@@ -21,6 +21,8 @@ export function Art({ id }: { id: string }) {
     )
   if (id === 'mango' || id === 'melon')
     return <img src={'./' + id + '.svg'} alt="" width="480" height="216" />
+  if (id === 'medme')
+    return <img alt="" src="./medme.webp" width="1400" height="630" />
   if (id === 'pokemon' || id === 'circle')
     return (
       <img
