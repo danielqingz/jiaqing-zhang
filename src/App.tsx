@@ -250,8 +250,8 @@ function Papers({
             ? '收起论文'
             : 'Show fewer papers'
           : zh
-            ? '查看全部 ' + papers.length + ' 篇论文'
-            : 'Browse all ' + papers.length + ' papers'}
+            ? '查看全部论文'
+            : 'Browse all papers'}
         {all ? <Minus size={16} /> : <Plus size={16} />}
       </button>
     </section>
