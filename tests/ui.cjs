@@ -75,7 +75,7 @@ test('lab shortcuts and both interactive models', async () => {
 })
 test('paper archive, year filter and search', async () => {
   await click('.s-publications')
-  assert.equal(count('.paper'), 10)
+  assert.equal(count('.paper'), 13)
   const input = get('.filters input')
   Object.getOwnPropertyDescriptor(
     w.HTMLInputElement.prototype,
@@ -90,7 +90,7 @@ test('paper archive, year filter and search', async () => {
   await tick()
   assert.equal(count('.paper'), 0)
   await click('#publications p button')
-  assert.equal(count('.paper'), 10)
+  assert.equal(count('.paper'), 13)
   await click('#publications .more')
   assert.equal(count('.paper'), 3)
 })

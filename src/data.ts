@@ -9,6 +9,8 @@ export const links = {
   company: 'https://github.com/danielqingz/OpenCompany',
   melon: 'https://papers.miccai.org/miccai-2025/0554-Paper5426.html',
   mango: 'https://arxiv.org/abs/2412.17832',
+  pokemon: 'https://github.com/danielqingz/pokemongpt-mcp',
+  pokemonMcp: 'https://pokemongpt-455505.uc.r.appspot.com/mcp',
 }
 export const papers = [
   {
@@ -43,10 +45,10 @@ export const papers = [
 export const jobs = [
   [
     '2022 — Present',
-    'University of Florida · IC3',
+    'University of Florida · Intelligent Critical Care Center',
     'Graduate Research Assistant',
     'I build multimodal pipelines for ICU monitoring and train models that combine clinical records, video and wearable sensors. My work spans data collection, distributed training and evaluation.',
-    '佛罗里达大学 · IC3',
+    '佛罗里达大学 · 智能重症监护中心',
     '研究助理',
     '搭建重症监护数据管线，融合病历、视频和可穿戴传感器数据，负责从数据采集到分布式训练和模型评估的工作。',
   ],
@@ -146,27 +148,27 @@ export function work(zh: boolean) {
       id: 'pokemon',
       name: 'PokémonGPT',
       kind: 2,
-      meta: 'RAG · Python',
-      url: '',
+      meta: 'MCP · Python',
+      url: links.pokemon,
       summary: zh
-        ? '把收藏卡牌的爱好变成一个检索增强问答项目。'
-        : 'A retrieval assistant for Pokémon card questions, built around my collecting hobby.',
+        ? '通过 MCP 为 AI 助手提供宝可梦卡牌资料和市场价格。'
+        : 'Pokémon card details and market prices for AI assistants, served over MCP.',
       text: zh
-        ? '卡牌更新比模型训练快得多。我用 Python 构建检索流程，把相关卡牌资料加入模型上下文，让它根据检索到的信息回答具体问题。'
-        : 'Card sets change faster than a language model’s training data. I built a Python retrieval pipeline that looks up relevant card information and puts it into the model’s context before it answers a question.',
+        ? 'PokémonGPT 最初是 GPT Store 里的自定义 GPT，评分 4.3，累计 5,000 多次对话。新版是一个开放的 MCP 服务器，Claude、ChatGPT、Cursor 等客户端都能接入，查询约 21,000 张英文卡牌和 80,000 条 TCGplayer 报价，不用再让模型猜价格。'
+        : 'PokémonGPT began as a custom GPT, rated 4.3 across more than 5,000 conversations in the GPT Store. The new version is an open MCP server. Claude, ChatGPT, Cursor and other clients can connect to it and look up about 21,000 English cards and 80,000 TCGplayer listings, so prices are retrieved and not guessed.',
     },
     {
       id: 'circle',
-      name: 'UUCircle',
+      name: zh ? 'UU圈' : 'UUCircle',
       kind: 2,
       meta: 'React · Django',
       url: '',
       summary: zh
-        ? '帮助留学生组织线下活动、认识新朋友的社区小程序。'
-        : 'A community app for students to host meetups and find people with shared interests.',
+        ? '帮助留学生组织线下活动、认识新朋友的社区小程序，已有 5,000 多名真实留学生用户。'
+        : 'A community app where more than 5,000 international students host meetups and find people with shared interests.',
       text: zh
-        ? '我负责产品和开发团队的协作，围绕发布活动、邀请同学和报名设计服务，技术栈包括 React、Django 和 MySQL。'
-        : 'I led the product and engineering team behind a student community platform. We built event discovery, invitations and sign-ups with React, Django and MySQL, serving more than 5,000 users.',
+        ? 'UU圈的口号是“总有 UU 在身边”。平台已有 5,000 多名真实留学生用户，遍布北美和英国。我负责产品和开发团队的协作，围绕发布活动、邀请同学和报名设计服务，技术栈包括 React、Django 和 MySQL。'
+        : 'UUCircle has more than 5,000 real international student users across North America and the UK. I led the product and engineering team behind the platform. We built event discovery, invitations and sign-ups with React, Django and MySQL.',
     },
   ]
 }

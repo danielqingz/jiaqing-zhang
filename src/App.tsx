@@ -19,7 +19,7 @@ import {
   Plus,
   Minus,
 } from 'lucide-react'
-import { Art, Fusion, Lab, Spectrum } from './Graphics'
+import { Art, Connect, Fusion, Lab, Spectrum } from './Graphics'
 import { links, jobs, papers, work, type Project } from './data'
 
 const sections = ['home', 'work', 'publications', 'experience', 'contact']
@@ -115,6 +115,7 @@ function Detail({
           <p>{p.text}</p>
           {p.id === 'mango' && <Fusion zh={zh} />}
           {p.id === 'melon' && <Spectrum zh={zh} />}
+          {p.id === 'pokemon' && <Connect zh={zh} />}
           {p.url && (
             <a href={p.url} {...out} className="primary">
               {p.kind === 1
@@ -423,15 +424,14 @@ export default function App() {
               {zh ? (
                 <>
                   我是<strong>佛罗里达大学</strong>
-                  博士候选人，研究重症监护中的多模态学习，也在开发让多个 AI
-                  智能体协作的开源工具。
+                  博士候选人，研究重症监护中的多模态学习，平时喜欢开发各种神奇的小玩意儿。
                 </>
               ) : (
                 <>
                   I’m a PhD candidate at the{' '}
                   <strong>University of Florida</strong>. I build multimodal AI
-                  for critical care and open-source tools for teams of AI
-                  agents.
+                  for critical care and open-source AI
+                  agents tools.
                 </>
               )}
             </p>
@@ -527,6 +527,21 @@ export default function App() {
                 <span className="year">
                   {zh ? j[0].replace('Present', '至今') : j[0]}
                 </span>
+                <img
+                  className="logo"
+                  alt=""
+                  src={
+                    './logo-' +
+                    (j[1].includes('Tencent')
+                      ? 'tencent'
+                      : j[1].includes('IBM')
+                        ? 'ibm'
+                        : 'uf') +
+                    '.svg'
+                  }
+                  width="88"
+                  height="42"
+                />
                 <span>
                   <strong>{j[zh ? 4 : 1]}</strong>
                   <span>{j[zh ? 5 : 2]}</span>

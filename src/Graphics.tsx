@@ -1,10 +1,10 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { links } from './data'
 import {
   AudioLines,
   Check,
   Clock3,
-  CreditCard,
-  Users,
+  Copy,
   ChevronDown,
 } from 'lucide-react'
 
@@ -21,11 +21,56 @@ export function Art({ id }: { id: string }) {
     )
   if (id === 'mango' || id === 'melon')
     return <img src={'./' + id + '.svg'} alt="" width="480" height="216" />
-  const Icon = id === 'clocks' ? Clock3 : id === 'circle' ? Users : CreditCard
+  if (id === 'pokemon' || id === 'circle')
+    return (
+      <img
+        className="shot"
+        alt=""
+        src={'./' + id + '.webp'}
+        width={id === 'circle' ? 1186 : 1002}
+        height={id === 'circle' ? 964 : 702}
+      />
+    )
   return (
     <span className={'other-art ' + id}>
-      <Icon size={66} strokeWidth={1.2} />
+      <Clock3 size={66} strokeWidth={1.2} />
     </span>
+  )
+}
+
+export function Connect({ zh }: { zh: boolean }) {
+  const [copied, setCopied] = useState(false)
+  const url = links.pokemonMcp
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(url)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2200)
+    } catch {
+      window.prompt(zh ? '复制地址' : 'Copy URL', url)
+    }
+  }
+  return (
+    <div className="connect">
+      <div className="frequency">
+        {zh ? 'MCP 服务器地址' : 'MCP server URL'}
+        <b>{zh ? '免费 · 无需登录' : 'Free · no sign-in'}</b>
+      </div>
+      <div className="endpoint">
+        <code>{url}</code>
+        <button onClick={copy} aria-label={zh ? '复制地址' : 'Copy URL'}>
+          {copied ? <Check size={16} /> : <Copy size={16} />}
+        </button>
+      </div>
+      <small>
+        {zh
+          ? 'Claude：设置 → 连接器 → 添加自定义连接器，粘贴地址。'
+          : 'Claude: Settings → Connectors → Add custom connector, then paste the URL.'}
+      </small>
+      <small>
+        Claude Code: <code>claude mcp add --transport http pokemongpt {url}</code>
+      </small>
+    </div>
   )
 }
 
@@ -141,6 +186,18 @@ export function Spectrum({ zh }: { zh: boolean }) {
 
 export function Lab({ zh, open }: { zh: boolean; open: (id: string) => void }) {
   const [hint, setHint] = useState(false)
+  const [tour, setTour] = useState(false)
+  useEffect(() => {
+    try {
+      if (!localStorage.getItem('jz-lab')) setTour(true)
+    } catch {}
+  }, [])
+  function seen() {
+    setTour(false)
+    try {
+      localStorage.setItem('jz-lab', '1')
+    } catch {}
+  }
   const items = [
     ['publications', zh ? '论文' : 'Publications', 13, 48],
     ['mango', zh ? '多模态融合' : 'Explore MANGO', 39, 37],
@@ -148,7 +205,7 @@ export function Lab({ zh, open }: { zh: boolean; open: (id: string) => void }) {
     ['pokemon', 'PokémonGPT', 82, 64],
   ] as const
   return (
-    <div className={'lab' + (hint ? ' reveal' : '')}>
+    <div className={'lab' + (hint ? ' reveal' : '') + (tour ? ' tour' : '')}>
       <img
         width="1536"
         height="1024"
@@ -186,14 +243,30 @@ export function Lab({ zh, open }: { zh: boolean; open: (id: string) => void }) {
           className={'spot s-' + id}
           aria-label={label}
           style={{ left: x + '%', top: y + '%' }}
-          onClick={() => open(id)}
+          onClick={() => {
+            seen()
+            open(id)
+          }}
         >
           <span>{label}</span>
         </button>
       ))}
+      {tour && (
+        <div className="guide" role="status">
+          <span>
+            {zh
+              ? '这间实验室可以点击。试试发光的圆点，打开对应的项目和论文。'
+              : 'This lab is interactive. Click a glowing dot to open a project or my papers.'}
+          </span>
+          <button onClick={seen}>{zh ? '知道了' : 'Got it'}</button>
+        </div>
+      )}
       <button
         className="explore"
-        onClick={() => setHint(!hint)}
+        onClick={() => {
+          seen()
+          setHint(!hint)
+        }}
         aria-pressed={hint}
         aria-label={zh ? '显示实验室入口' : 'Show lab shortcuts'}
       >
